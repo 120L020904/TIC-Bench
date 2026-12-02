@@ -11,6 +11,10 @@
 
 Official repository for **"Deeply Interleaved Text-Image Contexts for Multimodal LLMs Assessment."** This repository primarily provides inference and evaluation code for TIC-Bench.
 
+## News
+
+- **2026-12-02:** Our paper [Deeply Interleaved Text-Image Contexts for Multimodal LLMs Assessment](https://arxiv.org/abs/2609.02573) has been accepted to **AAAI 2027**!
+
 <p align="center">
   <img src="assets/ticbench_teaser.png" alt="TIC-Bench input comparison and benchmark composition" width="78%">
 </p>
